@@ -79,13 +79,6 @@ Ingresar al proyecto:
 
 cd portafolioDanielGonzalez
 
-Iniciar un servidor local:
-
-npx http-server -p 8080
-
-Abrir en el navegador:
-
-http://localhost:8080
 Próximas mejoras
 Integración con un servicio de envío de correos.
 Panel de administración para proyectos.
